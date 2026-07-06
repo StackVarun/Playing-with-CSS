@@ -1,0 +1,34 @@
+.face {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background-color: #f0c987;
+    position: relative;
+}
+
+.mouth {
+    height: 100px;
+    width: 200px;
+    border-radius: 0 0 50px 50px;
+    background-color: #e74c3c;
+    position: absolute;
+    top: 250px;
+    left: 100px;
+}
+
+.left__eye, .right__eye {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 100px;
+    border-radius: 50%;
+    background-color: #000;
+}
+
+.left__eye {
+    left: 90px;
+}
+
+.right__eye {
+    left: 260px;
+}

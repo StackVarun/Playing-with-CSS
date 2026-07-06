@@ -1,0 +1,44 @@
+.outter{
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    justify-content: flex-start;
+    /* align-items: flex-start; */
+    border: 2px solid black;
+    /* align-content:flex-start; */
+}
+.inner{
+    height: 120px;
+    width: 50px;
+    background-color: #f50a0a;
+    margin: 1px;
+    border: 2px solid black;
+    text-align: center;
+}
+#card1:hover{
+    background-color: #0af5f5;
+    transform: scale(1.2);
+    transition: all 0.5s ease-in-out;
+}
+#card1{
+    flex-grow: 1 1;
+}
+#card2{
+    flex-grow: 2 2 100px;
+}
+#card3{
+    flex-grow: 3 3;
+}
+#card4{
+    flex-grow: 4 4  ;
+}
+#card5{
+    flex-grow: 5 5  ;
+}
+#card6{
+    flex-grow: 6 6;
+}
+#card7{         
+    flex-grow: 7 7;
+}
